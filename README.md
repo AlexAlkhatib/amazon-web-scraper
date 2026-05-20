@@ -27,11 +27,11 @@ Il illustre l’automatisation de la collecte de données web ainsi que leur sto
 
 ## 🎯 Objectifs du Projet
 
-✔️ Extraire des données produits depuis une page Amazon
-✔️ Nettoyer et structurer les données récupérées
-✔️ Stocker les données dans un fichier CSV
-✔️ Suivre l’évolution des prix dans le temps
-✔️ Automatiser la collecte de données
+- ✔️ Extraire des données produits depuis une page Amazon
+- ✔️ Nettoyer et structurer les données récupérées
+- ✔️ Stocker les données dans un fichier CSV
+- ✔️ Suivre l’évolution des prix dans le temps
+- ✔️ Automatiser la collecte de données
 
 
 ## 🔍 Données Collectées
@@ -108,11 +108,11 @@ Le scraping d’Amazon est soumis à des restrictions :
 
 ## 💡 Compétences Démontrées
 
-✔️ Web Scraping
-✔️ Manipulation HTML / DOM
-✔️ Automatisation en Python
-✔️ Nettoyage et stockage de données
-✔️ Suivi de données dans le temps
+- ✔️ Web Scraping
+- ✔️ Manipulation HTML / DOM
+- ✔️ Automatisation en Python
+- ✔️ Nettoyage et stockage de données
+- ✔️ Suivi de données dans le temps
 
 
 ## 👤 Auteur
