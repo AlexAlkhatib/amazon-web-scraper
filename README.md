@@ -7,11 +7,19 @@ Il illustre l’automatisation de la collecte de données web ainsi que leur sto
 
 ## 📁 Structure du Projet
 
-```bash
-📦 amazon-web-scraper
- ┣ 📄 Amazon Web Scraper.ipynb
- ┣ 📄 amazon_data.csv (généré)
- ┗ 📄 README.md
+```
+amazon-web-scraper/
+├── .gitattributes
+├── Amazon Web Scraper.ipynb
+├── Amazon Web Scraper.pdf
+├── LICENSE
+├── README.md
+├── data/
+│   └── AmazonWebScraperDataset.csv
+└── streamlit/
+    ├── app.py
+    └── requirements.txt
+
 ```
 
 
